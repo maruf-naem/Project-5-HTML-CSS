@@ -1,0 +1,1077 @@
+:root{
+    --primary-color: #191C24;
+    --secondery-color: red;
+    --border-radius: .6rem;
+    --transition: all .3s;
+    --padding: 5rem 8rem;
+    --padding2: 1rem 1.5rem;   
+    --row-gap: 1.2rem;
+    --column-gap: 1.2rem;   
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    Outline: none;
+    color: white;
+}
+
+
+
+/* Most common Classe start here */
+
+.h2{
+  font-size: 3rem;
+}
+
+.h3{
+  font-size: 2.5rem;
+}
+.h4{
+  font-size: 2rem;
+}
+
+.pera{
+  font-size: 1.2rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+
+.strong-text{
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: red;
+}
+
+.rgap{
+  row-gap: .8rem;
+}
+
+
+.btn{
+  background-color: red;
+  padding: .6rem 1.5rem;
+  transition: var(--transition);
+  border: none;
+  font-size: 1.2rem;
+  border-radius: 5px;
+}
+
+.btn:hover{
+  transform: scale(1.1)
+}
+
+
+/* Most common Classe End here */
+
+
+
+
+
+
+/* Hero section starts here */
+
+.Hero-container{
+  height: 100vh;
+  width: 100%;
+  background-image: url(heroimage-2.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.Hero-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Black overlay with 50% opacity */
+  z-index: 1; /* Place the overlay above the background image */
+}
+
+
+.Hero-container-2{
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 1rem;
+}
+
+.Hero-container-h1{
+  font-size: 3.8rem;
+}
+
+.Hero-icon{
+  font-size: 3.5rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 2.5rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+}
+
+
+/* Hero section End here */
+
+
+
+ /* Home About secton starts from here  */
+
+
+
+
+.aboutsection{
+       height: 100vh;
+       width: 100%;
+       background-color: black;
+       display: flex;
+       padding: var(--padding);
+       column-gap: 1.5rem;
+}
+
+
+
+ /* Div 1 css design start from here */
+
+
+.about-div1{
+  width: 50%;
+  height: 100%;
+  Display: flex;
+  justify-content: end;
+}
+
+
+.about-div1-div1{
+  width: 20%;
+  height: 22%;
+  background-color: var(--primary-color);
+  position: absolute;
+  z-index: 1;
+  /* margin-top: 28rem;
+  margin-right: 14rem; */
+  margin-top: 30%;
+  margin-right: 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-div1-div1-h3{
+  color: red;
+  font-weight: 800;
+}
+
+.about-div1-div1-h4{
+  font-weight: 800;
+  font-size: 3rem;
+}
+  
+
+.about-div1-div2{
+  width: 80%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-image: url(about-image.jpg);
+  position: relative;
+}
+
+
+ /* Div 1 css design Ends from here */
+
+
+
+
+
+ /* Div 2 css design Starts from here */
+
+
+
+.about-div2{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem:
+  padding: var(--padding);
+}
+
+.about-div2-div1{
+     height: 65%;
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     padding: var(--padding2);
+     justify-content: space-evenly;
+     
+}
+
+.about-div2-div2{
+  height: 35%;
+  width: 100%;
+  padding: var(--padding2);
+  display: flex;
+  column-gap: 2.8rem;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.about-div2-div2-div1{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-div2-div2-div2{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+
+ /* Div 2 css design Ends from here */
+
+
+
+
+
+
+
+  /* Home About secton Ends from here  */
+
+
+
+  
+
+   /* Home service secton starts from here  */ 
+
+
+.service{
+  height:100vh;
+  width:100%;
+  background-color: rgb(0, 0, 0);
+  padding: var(--padding);
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--row-gap);
+}
+
+.service-di1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+  row-gap: var(--row-gap);
+}
+
+.service-div2{
+  height: 80%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: var(--row-gap);
+  column-gap: var(--column-gap);
+  box-sizing: border-box;
+}
+
+
+.service-s{
+ width: 32%;
+ height: 50%;
+ background-color: var(--primary-color);
+ padding: var(--padding2);
+ display: flex;
+ flex-direction: column;
+ justify-content: space-evenly;
+ align-items: center;
+}
+
+
+
+   /* Home service secton Ends from here  */ 
+
+
+
+
+
+    /* Home service price secton starts from here  */
+    
+    
+     .service-price{
+       height: 100vh;
+       width: 100%;
+       background-color: black;
+       padding: var(--padding); 
+       display: flex;       
+      }
+
+      .service-price-div1{
+        height: 100%;
+        width: 50%;
+        background-color: var(--primary-color);
+        padding: 2rem  2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+      }
+
+
+      .price-btn{
+        background-color: black;
+        border: none;
+        padding: 1rem 3rem;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        color: red;
+      }
+
+      .service-div2-h2{
+        font-size: 2.2rem;
+        text-transform: capitalize;
+      }
+
+      .service-price-div1-div{
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 2px white solid;
+        Padding-top: 1rem;
+        padding-bottom: .5rem;
+      }
+
+      .price-p{
+        font-size: 1.2rem;
+        font-weight: 500;
+      }
+      .price-p-red{
+        color: red;
+        font-size: 1.1rem;
+      }
+
+      .service-price-div2{
+        height: 100%;
+        width: 50%;
+        background-image: url(image3.png);
+        background-size: cover;
+        background-position: center;
+      }
+
+      
+
+    /* Home service Price secton Ends from here  */ 
+
+
+
+     /* Home service Day secton Starts from here */
+
+   .service-Day-div2{
+    height: 100%;
+        width: 50%;
+        background-image: url(dayimage.jpg);
+        background-size: cover;
+        background-position: center;
+   }
+
+
+     /* Home service Day secton End from here  */
+
+
+
+     /* Footer Starts from here */
+
+         .footer-div{
+          height: 5rem;
+          width: 100%;
+          background-color: var(--primary-color);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+         }
+
+         .footer-pera{
+          word-spacing: .2rem;
+          font-size: 1.2rem;
+         }
+
+     /* Footer Ends from here */
+
+
+
+
+
+
+/* >.............................................................................................................................> */
+
+
+
+/* Responsive design 1450 px starts here */
+
+
+
+@media screen and  (max-width: 1450px) {
+
+.about-div1-div1{
+  margin-top: 26%;
+  margin-right: 15%;
+}
+
+:root{
+    --padding: 4rem 7rem;
+    --padding2: 1rem 1.4rem;      
+}
+
+
+.h2{
+  font-size: 2rem;
+}
+
+.h3{
+  font-size: 1.8rem;
+}
+.h4{
+  font-size: 1.4rem;
+}
+
+.pera{
+  font-size: 1.2rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+
+}
+
+
+/* Responsive design 1450 px Ends here */
+
+
+
+/* Responsive design 1100 px starts here */
+
+
+@media screen and  (max-width: 1100px) {
+
+
+:root{
+    --padding: 3rem 5rem;
+    --padding2: .8rem 1.4rem;      
+}
+
+
+.h2{
+  font-size: 2rem;
+}
+
+.h3{
+  font-size: 1.8rem;
+}
+.h4{
+  font-size: 1.4rem;
+}
+
+.pera{
+  font-size: 1.2rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+
+.btn{
+  background-color: red;
+  padding: .6rem 1.5rem;
+  transition: var(--transition);
+  border: none;
+  font-size: 1.1rem;
+  border-radius: 5px;
+}
+
+
+.about-div1-div1{
+  margin-top: 35%;
+  margin-right: 15%;
+
+}
+
+
+
+
+
+
+.service{
+  height: 100%;
+  width:100%;
+  background-color: rgb(0, 0, 0);
+  padding: var(--padding);
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--row-gap);
+}
+
+.service{
+  padding: 2rem 3rem;
+}
+
+.service-s{
+ width: 48%;
+}
+
+}
+
+
+/* Responsive design 1100 px Ends here */
+
+
+
+/* Responsive design 980px starts here */
+
+
+
+@media screen and (max-width: 980px) {
+
+
+
+
+  .Hero-container-2{
+  row-gap: .8rem;
+}
+  .Hero-container-h1{
+  font-size: 2.8rem;
+}
+.Hero-icon{
+  font-size: 2.5rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 1.5rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: .8rem;
+}
+
+
+
+
+
+
+  .about-div1-div1{
+  margin-top: 35%;
+  margin-right: 15%;
+}
+
+:root{
+    --padding: 2rem 3rem;
+    --padding2: .8rem 1.4rem;      
+}
+
+
+.h2{
+  font-size: 1.8rem;
+}
+
+.h3{
+  font-size: 1.6rem;
+}
+.h4{
+  font-size: 1.2rem;
+}
+
+.pera{
+  font-size: 1.1rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+.btn{
+  background-color: red;
+  padding: .6rem 1.5rem;
+  transition: var(--transition);
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+
+
+}
+
+
+/* Responsive design 980 px End here */
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive design 700 px starts here */
+
+
+@media screen and (max-width: 700px) {
+
+
+
+  .Hero-container-2{
+  row-gap: .6rem;
+}
+  .Hero-container-h1{
+  font-size: 2.2rem;
+}
+.Hero-icon{
+  font-size: 2rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 1.5rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: .6rem;
+}
+
+
+
+
+
+
+
+.about-div1-div1{
+  margin-top: 60%;
+  margin-right: 15%;
+}
+
+:root{
+    --padding: 1.5rem 2rem;
+    --padding2: .6rem 1rem;      
+}
+
+
+.h2{
+  font-size: 1.4rem;
+}
+
+.h3{
+  font-size: 1.2rem;
+}
+.h4{
+  font-size: 1rem;
+}
+
+.pera{
+  font-size: 1.1rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+
+
+
+ .price-p{
+        font-size: 1rem;
+        font-weight: 500;
+      }
+ .service-div2-h2{
+        font-size: 1.5rem;
+        text-transform: capitalize;
+      }
+
+.price-btn{
+        background-color: black;
+        border: none;
+        padding: .9rem 2.4rem;
+        border-radius: 5px;
+        font-size: 1rem;
+        color: red;
+      }
+
+}
+
+
+/* Responsive design 700 px End here */
+
+
+
+
+
+
+
+/* Responsive design 550 px starts here */
+
+
+@media screen and (max-width: 600px) {
+
+
+
+
+
+
+  .Hero-container-2{
+  row-gap: .3rem;
+}
+  .Hero-container-h1{
+  font-size: 1.8rem;
+}
+.Hero-icon{
+  font-size: 1.6rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 1.3rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: .3rem;
+}
+
+.Hero-container{
+  height: 70vh;
+}
+
+.Hero-container-2{
+  height: 70vh;
+}
+
+
+
+
+
+:root{
+    --padding: 1.2rem 1.5rem;
+    --padding2: .8rem 1.4rem;      
+}
+
+
+.h2{
+  font-size: 1.2rem;
+}
+
+.h3{
+  font-size: 1.1rem;
+}
+.h4{
+  font-size: 1.0rem;
+}
+
+.pera{
+  font-size: .9rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+
+.btn{
+  background-color: red;
+  padding: .6rem 1.5rem;
+  transition: var(--transition);
+  border: none;
+  font-size: .8rem;
+  border-radius: 5px;
+}
+
+
+
+
+
+.aboutsection{
+       height: 100vh;
+       width: 100%;
+       display: flex;
+       flex-direction: column;
+       padding: var(--padding);
+       row-gap: .8rem;
+}
+
+.about-div1{
+  width: 100%;
+  height: 50%;
+  Display: flex;
+  justify-content: center;
+}
+
+.about-div2{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem:
+}
+
+.about-div1-div1{
+  display: none;
+}
+
+
+
+.service{
+  height: 100%;
+  width:100%;
+  background-color: rgb(0, 0, 0);
+  padding: var(--padding);
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--row-gap);
+}
+.service{
+  padding: 1.5rem 2.5rem;
+}
+
+.service-s{
+ width: 100%;
+}
+
+
+
+
+ .service-price{
+      
+       width: 100%;
+       background-color: black;
+       padding: var(--padding); 
+       display: flex;   
+       flex-direction: column;
+       row-gap: .5rem;    
+      }
+
+      .service-price-div1{
+        height: 50%;
+        width: 100%;
+        background-color: var(--primary-color);
+        padding: 1rem  1rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+      }
+    
+      .service-price-div2{
+        height: 50%;
+        width: 100%;
+      }
+
+       .service-price-div1-div{
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 2px white solid;
+        Padding-top: .4rem;
+        padding-bottom: .15rem;
+      }
+      
+
+.price-btn{
+        background-color: black;
+        border: none;
+        padding: .8rem 2rem;
+        border-radius: 5px;
+        font-size: .8rem;
+        color: red;
+      }
+ 
+      .service-Day-div2{
+        height: 50%;
+        width: 100%;
+      }
+      
+}
+
+
+/* Responsive design 600 px End here */
+
+
+
+/* Responsive design 450 px starts here */
+
+
+@media screen and (max-width: 450px) {
+
+
+/* The Hero section design stars from here */
+
+
+  .Hero-container-2{
+  row-gap: .2rem;
+}
+  .Hero-container-h1{
+  font-size: 1.4rem;
+}
+.Hero-icon{
+  font-size: 1.4rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 1.2rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: .3rem;
+}
+
+
+
+
+.Hero-container{
+  height: 70vh;
+}
+
+.Hero-container-2{
+  height: 70vh;
+}
+
+
+/* .Hero-container-h1{
+  font-size: 3.8rem;
+}
+
+.Hero-icon{
+  font-size: 3.5rem;
+}
+
+.hicon{
+  color: red;
+}
+
+.Hero-container-h2{
+  font-size: 2.5rem;
+}
+
+.Hero-container-div2-div1, .Hero-container-div2-div2{
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+} */
+
+
+/* Hero section End here */
+
+
+
+
+
+
+:root{
+    --padding: .8rem 1.2rem;
+    --padding2: .6rem 1rem;      
+}
+
+
+.h2{
+  font-size: 1rem;
+}
+
+.h3{
+  font-size: .9rem;
+}
+.h4{
+  font-size: .8rem;
+}
+
+.pera{
+  font-size: .8rem;
+  text-align: justify;
+  color: rgb(189, 189, 189);
+}
+.btn{
+  background-color: red;
+  padding: .6rem 1.5rem;
+  transition: var(--transition);
+  border: none;
+  font-size: .7rem;
+  border-radius: 5px;
+}
+
+
+
+
+
+.aboutsection{
+       height: 100vh;
+       width: 100%;
+       display: flex;
+       flex-direction: column;
+       padding: var(--padding);
+       row-gap: .5rem;
+}
+
+.about-div1{
+  width: 100%;
+  height: 50%;
+  Display: flex;
+  justify-content: center;
+}
+
+.about-div2{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  row-gap: .5rem:
+}
+
+.about-div2-div2{
+  column-gap: 1.5rem;
+}
+
+.about-div1-div1{
+  display: none;
+}
+
+
+.service-div2-h2{
+        font-size: 1.2rem;
+        text-transform: capitalize;
+        
+      }
+
+}
+
+
+/* Responsive design 450 px End here */
+
